@@ -1,6 +1,7 @@
 """
 The default group of operations that pygooglecloud has
 """
+
 import json
 import os
 import re
@@ -117,7 +118,7 @@ def _is_valid_json_file(path: str) -> bool:
     try:
         with open(path, encoding="utf-8") as stream:
             json.load(stream)
-    except (OSError, ValueError):
+    except OSError, ValueError:
         return False
     return True
 
